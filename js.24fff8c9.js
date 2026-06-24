@@ -13,4 +13,4 @@ const e="hello",l="bye",o=()=>"hello",b=()=>"bye";module.exports={hello:o,bye:b}
 },{}],"QvaY":[function(require,module,exports) {
 "use strict";var e=d(require("./printResult")),u=d(require("./add")),t=d(require("./subtract")),r=require("./multiply"),l=require("./divide");function d(e){return e&&e.__esModule?e:{default:e}}const i=require("./greeter");(0,e.default)(i.hello()),(0,e.default)(i.bye());let a=10,f=5;(0,e.default)((0,u.default)(a,f)),(0,e.default)((0,t.default)(a,f)),(0,e.default)((0,r.multiply)(a,f)),(0,e.default)((0,l.divide)(a,f));
 },{"./printResult":"lrjy","./add":"QOLQ","./subtract":"zdiE","./multiply":"jNKe","./divide":"rnuk","./greeter":"qZb2"}]},{},["QvaY"], null)
-//# sourceMappingURL=/js.24fff8c9.js.map
+//# sourceMappingURL=js.24fff8c9.js.map
